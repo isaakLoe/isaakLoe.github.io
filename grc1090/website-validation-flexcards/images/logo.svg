@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 80" role="img" aria-label="Summit Shine Window Care">
+	<rect x="4" y="8" width="64" height="64" rx="6" fill="none" stroke="#333333" stroke-width="4"/>
+	<path d="M8 66 L28 34 L38 48 L48 28 L64 66 Z" fill="#145c9e"/>
+	<path d="M54 12 L56.5 19.5 L64 22 L56.5 24.5 L54 32 L51.5 24.5 L44 22 L51.5 19.5 Z" fill="#333333"/>
+	<text x="82" y="38" font-family="serif" font-size="27" font-weight="bold" fill="#333333">Summit Shine</text>
+	<text x="83" y="60" font-family="sans-serif" font-size="13" letter-spacing="2.6" fill="#555555">WINDOW CARE</text>
+</svg>
