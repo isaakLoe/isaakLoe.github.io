@@ -131,7 +131,6 @@ nav ul li a {
   text-decoration: none;
 }
 
-/* Critique fix: nav links turn blue and white on hover, like the card buttons */
 nav ul li a:hover {
   color: rgb(255, 255, 255);
   background-color: rgb(20, 92, 158);
@@ -311,7 +310,6 @@ footer p {
     margin: 0 0 0 0.5rem;
   }
 
-  /* Critique fix: wider page and larger logo on desktop */
   div.container, div.home-container {
     max-width: 75em;
     margin: auto;
