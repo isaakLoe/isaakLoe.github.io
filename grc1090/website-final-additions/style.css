@@ -339,16 +339,24 @@ footer p {
   }
 
   div.container, div.home-container {
-    max-width: 75em;
+    max-width: 90em;
     margin: auto;
   }
 
+  header {
+    padding: 0.75rem 3rem;
+  }
+
   h1 {
-    width: 15rem;
+    width: 19rem;
   }
 
   main {
-    padding: 2rem 2rem 5rem;
+    padding: 2rem 3rem 5rem;
+  }
+
+  p, article {
+    max-width: 46rem;
   }
 
   p.slogan {
